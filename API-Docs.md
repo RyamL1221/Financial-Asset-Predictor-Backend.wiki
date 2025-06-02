@@ -14,7 +14,7 @@ Welcome to the Financial-Asset-Predictor-Backend wiki! We'll document our API he
 | Situation           | Return Value              
 |---------------------|----------------------------|
 | Retrieves stock ticker information successfully      | {'statusCode': 200, body:  
-        "ticker":stock_ticker,
+        "ticker": stock_ticker,
         "macd":             macd_values,
         "rsi":              rsi_values,
         "country":          profile.get("country"),
