@@ -13,5 +13,5 @@ Welcome to the Financial-Asset-Predictor-Backend wiki! We'll document our API he
 
 | Situation           | Return Value              
 |---------------------|----------------------------|
-| Retrieves stock ticker information successfully      | {'statusCode': 200, body: "ticker": stock_ticker, "macd": macd_values, "rsi": rsi_values, "country": profile.get("country"), "name": profile.get("name"), "shareOutstanding": profile.get("shareOutstanding"), "weburl": profile.get("weburl")}             
+| Retrieves stock ticker information successfully      | {"eps": eps, "ticker": stock_ticker, "macd": macd_values, "rsi": rsi_values, "bollinger_bands": bollinger_band_values, "beta": beta, "ey": ey, "country": profile.get("country"), "name": profile.get("name"), "shareOutstanding": profile.get("shareOutstanding"), "weburl": profile.get("weburl")}            
 | Internal error      | {'statusCode': 500, 'error': 'Internal server error'}
